@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <defs>
+    <linearGradient id="background" x1="30" y1="24" x2="438" y2="576" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172947"/>
+      <stop offset="1" stop-color="#0B1425"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(216 251 -212 183 122 149)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#477FD2" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#477FD2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="600" rx="28" fill="url(#background)"/>
+  <rect width="480" height="600" rx="28" fill="url(#glow)"/>
+  <path d="M56 172a184 184 0 0 1 368 0M78 172a162 162 0 0 1 324 0" stroke="#A8C9FF" stroke-opacity=".15"/>
+  <circle cx="240" cy="260" r="118" stroke="#A8C9FF" stroke-opacity=".11"/>
+  <circle cx="240" cy="260" r="88" stroke="#A8C9FF" stroke-opacity=".12"/>
+  <path d="M63 430h87m180 0h87M82 449h39m238 0h39" stroke="#A8C9FF" stroke-opacity=".25" stroke-linecap="round"/>
+  <rect x="28" y="28" width="424" height="544" rx="20" stroke="#D3E5FF" stroke-opacity=".16"/>
+  <text x="240" y="271" fill="#D9E8FF" font-family="Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-8" text-anchor="middle">BR</text>
+  <path d="M205 286h70" stroke="#75A9F2" stroke-linecap="round" stroke-width="2"/>
+  <text x="240" y="328" fill="#AFC6E5" font-family="Arial,sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">FOTO PROFIL</text>
+  <text x="240" y="548" fill="#C5D8F4" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" text-anchor="middle">GANTI DENGAN FOTOMU</text>
+</svg>
